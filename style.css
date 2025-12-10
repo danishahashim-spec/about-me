@@ -1,0 +1,54 @@
+body {
+    font-family: 'Franklin Gothic Medium', sans-serif;
+    background-color: rgb(72, 37, 4);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width:80%;
+    max-width: 700px;
+    margin: 40px auto;
+    background: rgb(210, 185, 167);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+
+}
+h1 {
+    text-align: center;
+    color: #64390c;
+}
+
+.profile-img {
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+    border-radius: 50%;
+    border: 3px solid #6a3917;
+}
+
+.intro {
+    text-align: center;
+    color: #4c2c06;
+    line-height: 1.5;
+}
+
+.about-list {
+    margin-top: 20px;
+    color: #444;
+}
+
+.linkedin {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 15px;
+    background: #0077b5;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.linkedin:hover {
+    background: #005f8c;
+}
